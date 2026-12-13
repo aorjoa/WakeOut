@@ -1,0 +1,653 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0D11CFD0F688C9C3B0D9F39C /* count_7.m4a in Resources */ = {isa = PBXBuildFile; fileRef = A83B2CD27757EEF54B1EEE63 /* count_7.m4a */; };
+		100B15BCD449AAB833BCE859 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A6050C93EA7A9F60B5447B2D /* Assets.xcassets */; };
+		135A61545066C46BDB4BBEFB /* count_5.m4a in Resources */ = {isa = PBXBuildFile; fileRef = FF1BF9A73B015B893A87F063 /* count_5.m4a */; };
+		16A2200D34885928819B5DA2 /* WorkoutCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 400E074EAF9ECF3AA0E462A1 /* WorkoutCatalog.swift */; };
+		182C2C9AACE8023FEDA6E7D9 /* AorTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53903BFFFDD801D821E50933 /* AorTheme.swift */; };
+		1ADA074D541EEFD0B5DD369D /* guide_bicycle_crunch.m4a in Resources */ = {isa = PBXBuildFile; fileRef = F3345B282AA3837966355555 /* guide_bicycle_crunch.m4a */; };
+		1BE5F1785446FC004D70A855 /* guide_leg_raise.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 56B2F468043D023518516A45 /* guide_leg_raise.m4a */; };
+		1F026E5975AF83CAC81161CF /* guide_pike_push_up.m4a in Resources */ = {isa = PBXBuildFile; fileRef = E7C9C1535FF01CCD0A03E012 /* guide_pike_push_up.m4a */; };
+		20E3C25FE84ABBDF251FC106 /* start_bicep_curl.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 1F362C23D3156D5F073C4B02 /* start_bicep_curl.m4a */; };
+		22D3355496DE0F1FDAAB91D7 /* guide_russian_twist.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 6392829C49FE1506DAD8976F /* guide_russian_twist.m4a */; };
+		275F66D1C3ECAB46AE9D9BD0 /* KaiBase.usdz in Resources */ = {isa = PBXBuildFile; fileRef = 5C753FF493A958148CA93ABA /* KaiBase.usdz */; };
+		2926BF9652302BC01C69BCB2 /* count_14.m4a in Resources */ = {isa = PBXBuildFile; fileRef = A27D45CC0351C6A874224E83 /* count_14.m4a */; };
+		2EF74B7965785A78DF783CCD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AD5B641232929990146671F /* ContentView.swift */; };
+		2F17BA4D13F5342425602DE7 /* count_15.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 58B0D3E38A944313C2BEE33D /* count_15.m4a */; };
+		317698751A2EB2F0016A0732 /* count_8.m4a in Resources */ = {isa = PBXBuildFile; fileRef = A98FBA4F10079E48D8F1BC19 /* count_8.m4a */; };
+		359A0CF0F447AC73BEE61BB7 /* rest_start.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 5DF896BF2484BF63E0FBFEAD /* rest_start.m4a */; };
+		38ADF1C0D754982651B682CB /* start_mountain_climber.m4a in Resources */ = {isa = PBXBuildFile; fileRef = BACA52CF06D8C13DE1FE3598 /* start_mountain_climber.m4a */; };
+		3A84721BE9EB91EA229FC65A /* guide_chair_dip.m4a in Resources */ = {isa = PBXBuildFile; fileRef = DDAC710C2975092DCC253325 /* guide_chair_dip.m4a */; };
+		400FAF3A397A8652B14A06DF /* halfway.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4D56D0092D304457D985C721 /* halfway.m4a */; };
+		4800284A0DA6DA1FC133BC9A /* guide_push_up.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 63E26C9CF5C06036E10703E5 /* guide_push_up.m4a */; };
+		4B6E61B5F05E80CE6D300707 /* ProgramDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D9807C6C4634D0D2247EADB /* ProgramDetailSheet.swift */; };
+		4C09BE6E86F1988CAE313A89 /* start_hammer_curl.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 749A01106ABA656AD0705C2E /* start_hammer_curl.m4a */; };
+		4ECF8DC58E52056D669E1349 /* WakeOutApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2C0F797C11B0C39CE9B074D /* WakeOutApp.swift */; };
+		567582A12251279A7A432F30 /* start_bicycle_crunch.m4a in Resources */ = {isa = PBXBuildFile; fileRef = BC9CE5CF38AFDA968AEA7ED8 /* start_bicycle_crunch.m4a */; };
+		5D7FD31A607FD85A51EE161A /* Trainer3DRig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A713960A3265EB2FDEE621 /* Trainer3DRig.swift */; };
+		70B75EFB11B9F1EC17CAF178 /* count_10.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 41AC7B80F8F7A9B6F6756696 /* count_10.m4a */; };
+		7101DCDED86873D5C9BC4831 /* workout_complete.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 7A61FBA5D3A859246DD17C25 /* workout_complete.m4a */; };
+		7167EF086B69A7AB2D4EBC95 /* ExerciseLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9D97671488BE119D0141F2 /* ExerciseLibraryView.swift */; };
+		75F14730C80062F2A6E7022F /* start_chair_dip.m4a in Resources */ = {isa = PBXBuildFile; fileRef = D4DB9519BB1A07CB373E4008 /* start_chair_dip.m4a */; };
+		7C673597A527DE3059E9F1AB /* count_12.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 1E2C7E1F9BA13A111BB960A9 /* count_12.m4a */; };
+		813C7F4FCDEA8B56C23EFA55 /* guide_plank_hold.m4a in Resources */ = {isa = PBXBuildFile; fileRef = F6739470CDD545B281209BF1 /* guide_plank_hold.m4a */; };
+		822301252DDFB7F053CC0BC4 /* count_11.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 238EBB605894B3E37C87FF2D /* count_11.m4a */; };
+		8D5F0412C6073D6F1089876A /* count_4.m4a in Resources */ = {isa = PBXBuildFile; fileRef = D3C00A147299CFB44A6E52E8 /* count_4.m4a */; };
+		909A404E331CC5A323D7C98E /* guide_ab_crunch.m4a in Resources */ = {isa = PBXBuildFile; fileRef = CA72741AAD0B455BD9DBB277 /* guide_ab_crunch.m4a */; };
+		9AABE22E90A66F424A4ECF39 /* start_pike_push_up.m4a in Resources */ = {isa = PBXBuildFile; fileRef = BC422F161FD1D795B0C046EF /* start_pike_push_up.m4a */; };
+		9ADD521719DF75B9C20CE6DA /* count_9.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 54660334885359FB7C6D9C32 /* count_9.m4a */; };
+		9D1781A184592E45814B59FA /* count_2.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4725CF18B0AE80882A42B946 /* count_2.m4a */; };
+		A07068288872D1D774930782 /* ActiveWorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7470107F247529766D11C58 /* ActiveWorkoutView.swift */; };
+		A9D3D662A8210499D60A429A /* WorkoutHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2015362EAABF28202652B0EE /* WorkoutHistory.swift */; };
+		AE7F38DD6C7FA473B38D37E9 /* WorkoutStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3F38031838162BA422FD533 /* WorkoutStore.swift */; };
+		AF7AEB3EF7A45A1B75FEC66C /* start_leg_raise.m4a in Resources */ = {isa = PBXBuildFile; fileRef = C153861205DE94DA013459FA /* start_leg_raise.m4a */; };
+		B214C1E47E1F954BD1A701A7 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2690EF21231DDF2E4CA8E63 /* HomeView.swift */; };
+		B30C27225F2D15EB4D04B59D /* guide_hammer_curl.m4a in Resources */ = {isa = PBXBuildFile; fileRef = E0A9770D0AD8AD7C56E534E5 /* guide_hammer_curl.m4a */; };
+		B3CAC53DDD7C78F26F9A5BE4 /* start_ab_crunch.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 5F84549D0C6F264F44F9406B /* start_ab_crunch.m4a */; };
+		B64B229B330D3FBBB843B5A9 /* start_push_up.m4a in Resources */ = {isa = PBXBuildFile; fileRef = A9E6214C5E44919D81B90C08 /* start_push_up.m4a */; };
+		B8F31522B34E8D6EBCF259B8 /* start_russian_twist.m4a in Resources */ = {isa = PBXBuildFile; fileRef = BB8E62CC10A10F172E706ED3 /* start_russian_twist.m4a */; };
+		B9793A9B1AA9EEA97DB0F73B /* WorkoutProgram.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E3EAA2A46BC6E47AB741EA6 /* WorkoutProgram.swift */; };
+		B9BB9FCD919AEB5C6CCB7665 /* coach_enabled.m4a in Resources */ = {isa = PBXBuildFile; fileRef = E77466966DE3CB4E553296EB /* coach_enabled.m4a */; };
+		BD40C48D78A8DF9BC54CD6FC /* Trainer3DView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66FB5952C0FD7ECB7FAB9AA0 /* Trainer3DView.swift */; };
+		C285D21203196EC51B48034B /* count_6.m4a in Resources */ = {isa = PBXBuildFile; fileRef = FFDF6D0806D6991BDF339C61 /* count_6.m4a */; };
+		C38862C8D0105491D96B399F /* count_16.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 268EF22CE269410177DC3605 /* count_16.m4a */; };
+		C3C565955DECA9A9577DF42F /* MuscleBodyMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1375BD92E74AAA6DBB0EEAC1 /* MuscleBodyMapView.swift */; };
+		CEDA1F001EC6C516B341D98A /* start_plank_hold.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 6E22F22399A027AB4583BA0D /* start_plank_hold.m4a */; };
+		D1832B89C6EC4A34C4544524 /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE3A6020FD93AE4623E10920 /* SharedComponents.swift */; };
+		D3295EB2548B429CB071E937 /* ProgressViewTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0DF2E3873A195962E094DB5 /* ProgressViewTab.swift */; };
+		D5910CDC64CC68E785648464 /* get_ready.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 782B0D9942C9765DF81A8270 /* get_ready.m4a */; };
+		D79DFD2B834DBDB5270DB454 /* guide_diamond_push_up.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 885FD91001E89146731B3CDE /* guide_diamond_push_up.m4a */; };
+		D7FA5E5B6C418C13F9F4E2F5 /* count_1.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 3D54E82E3AF362D38D531BD4 /* count_1.m4a */; };
+		D92D41E442C0EC46A6B30FA5 /* guide_mountain_climber.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 92409785B6E49DB862C1A753 /* guide_mountain_climber.m4a */; };
+		DA3AB95CD983B508A74713CF /* Exercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = 749732D19CF15F5A8315CE13 /* Exercise.swift */; };
+		E20DED9256F2778D53740882 /* ExerciseDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 959DB3483235163DD5B0059F /* ExerciseDetailSheet.swift */; };
+		E54507AABC579CE532BAE6C9 /* ExerciseAnimationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C9282F0F062742D0016038E /* ExerciseAnimationView.swift */; };
+		E6F1D3D66B538ABF7F944067 /* count_13.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 7A71CAE90C716919B1579539 /* count_13.m4a */; };
+		F17D8B8E2D318BB446CA25E4 /* ThaiVoiceCoach.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37C880F6BA6C5CA0A5458588 /* ThaiVoiceCoach.swift */; };
+		F41269DA5D8C30EE394E1F03 /* guide_bicep_curl.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 7D0977B05BAE85D3C551BFD3 /* guide_bicep_curl.m4a */; };
+		F672B913F6A8CDD7E5F84B79 /* count_3.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 2371348D8F79AC95197BE679 /* count_3.m4a */; };
+		FBD9B609ADEE1F8496D14D6E /* Trainer3DAnimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4C937488CCAFAB10674792 /* Trainer3DAnimator.swift */; };
+		FDBFE9658E20742E2CFC5628 /* start_diamond_push_up.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 735B02EC5EB6C80250D05093 /* start_diamond_push_up.m4a */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		02A713960A3265EB2FDEE621 /* Trainer3DRig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trainer3DRig.swift; sourceTree = "<group>"; };
+		1375BD92E74AAA6DBB0EEAC1 /* MuscleBodyMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuscleBodyMapView.swift; sourceTree = "<group>"; };
+		1E2C7E1F9BA13A111BB960A9 /* count_12.m4a */ = {isa = PBXFileReference; path = count_12.m4a; sourceTree = "<group>"; };
+		1F362C23D3156D5F073C4B02 /* start_bicep_curl.m4a */ = {isa = PBXFileReference; path = start_bicep_curl.m4a; sourceTree = "<group>"; };
+		2015362EAABF28202652B0EE /* WorkoutHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutHistory.swift; sourceTree = "<group>"; };
+		208C273AD421DB94C1DF3C30 /* WakeOut.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = WakeOut.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2371348D8F79AC95197BE679 /* count_3.m4a */ = {isa = PBXFileReference; path = count_3.m4a; sourceTree = "<group>"; };
+		238EBB605894B3E37C87FF2D /* count_11.m4a */ = {isa = PBXFileReference; path = count_11.m4a; sourceTree = "<group>"; };
+		268EF22CE269410177DC3605 /* count_16.m4a */ = {isa = PBXFileReference; path = count_16.m4a; sourceTree = "<group>"; };
+		2C9282F0F062742D0016038E /* ExerciseAnimationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseAnimationView.swift; sourceTree = "<group>"; };
+		37C880F6BA6C5CA0A5458588 /* ThaiVoiceCoach.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThaiVoiceCoach.swift; sourceTree = "<group>"; };
+		3D54E82E3AF362D38D531BD4 /* count_1.m4a */ = {isa = PBXFileReference; path = count_1.m4a; sourceTree = "<group>"; };
+		3D9807C6C4634D0D2247EADB /* ProgramDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramDetailSheet.swift; sourceTree = "<group>"; };
+		3E3EAA2A46BC6E47AB741EA6 /* WorkoutProgram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutProgram.swift; sourceTree = "<group>"; };
+		400E074EAF9ECF3AA0E462A1 /* WorkoutCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutCatalog.swift; sourceTree = "<group>"; };
+		41AC7B80F8F7A9B6F6756696 /* count_10.m4a */ = {isa = PBXFileReference; path = count_10.m4a; sourceTree = "<group>"; };
+		4725CF18B0AE80882A42B946 /* count_2.m4a */ = {isa = PBXFileReference; path = count_2.m4a; sourceTree = "<group>"; };
+		4D56D0092D304457D985C721 /* halfway.m4a */ = {isa = PBXFileReference; path = halfway.m4a; sourceTree = "<group>"; };
+		4E9D97671488BE119D0141F2 /* ExerciseLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseLibraryView.swift; sourceTree = "<group>"; };
+		53903BFFFDD801D821E50933 /* AorTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AorTheme.swift; sourceTree = "<group>"; };
+		54660334885359FB7C6D9C32 /* count_9.m4a */ = {isa = PBXFileReference; path = count_9.m4a; sourceTree = "<group>"; };
+		56B2F468043D023518516A45 /* guide_leg_raise.m4a */ = {isa = PBXFileReference; path = guide_leg_raise.m4a; sourceTree = "<group>"; };
+		58B0D3E38A944313C2BEE33D /* count_15.m4a */ = {isa = PBXFileReference; path = count_15.m4a; sourceTree = "<group>"; };
+		5AD5B641232929990146671F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5C753FF493A958148CA93ABA /* KaiBase.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = KaiBase.usdz; sourceTree = "<group>"; };
+		5DF896BF2484BF63E0FBFEAD /* rest_start.m4a */ = {isa = PBXFileReference; path = rest_start.m4a; sourceTree = "<group>"; };
+		5F84549D0C6F264F44F9406B /* start_ab_crunch.m4a */ = {isa = PBXFileReference; path = start_ab_crunch.m4a; sourceTree = "<group>"; };
+		6392829C49FE1506DAD8976F /* guide_russian_twist.m4a */ = {isa = PBXFileReference; path = guide_russian_twist.m4a; sourceTree = "<group>"; };
+		63E26C9CF5C06036E10703E5 /* guide_push_up.m4a */ = {isa = PBXFileReference; path = guide_push_up.m4a; sourceTree = "<group>"; };
+		66FB5952C0FD7ECB7FAB9AA0 /* Trainer3DView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trainer3DView.swift; sourceTree = "<group>"; };
+		6E22F22399A027AB4583BA0D /* start_plank_hold.m4a */ = {isa = PBXFileReference; path = start_plank_hold.m4a; sourceTree = "<group>"; };
+		735B02EC5EB6C80250D05093 /* start_diamond_push_up.m4a */ = {isa = PBXFileReference; path = start_diamond_push_up.m4a; sourceTree = "<group>"; };
+		749732D19CF15F5A8315CE13 /* Exercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Exercise.swift; sourceTree = "<group>"; };
+		749A01106ABA656AD0705C2E /* start_hammer_curl.m4a */ = {isa = PBXFileReference; path = start_hammer_curl.m4a; sourceTree = "<group>"; };
+		782B0D9942C9765DF81A8270 /* get_ready.m4a */ = {isa = PBXFileReference; path = get_ready.m4a; sourceTree = "<group>"; };
+		7A61FBA5D3A859246DD17C25 /* workout_complete.m4a */ = {isa = PBXFileReference; path = workout_complete.m4a; sourceTree = "<group>"; };
+		7A71CAE90C716919B1579539 /* count_13.m4a */ = {isa = PBXFileReference; path = count_13.m4a; sourceTree = "<group>"; };
+		7D0977B05BAE85D3C551BFD3 /* guide_bicep_curl.m4a */ = {isa = PBXFileReference; path = guide_bicep_curl.m4a; sourceTree = "<group>"; };
+		885FD91001E89146731B3CDE /* guide_diamond_push_up.m4a */ = {isa = PBXFileReference; path = guide_diamond_push_up.m4a; sourceTree = "<group>"; };
+		8F4C937488CCAFAB10674792 /* Trainer3DAnimator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trainer3DAnimator.swift; sourceTree = "<group>"; };
+		92409785B6E49DB862C1A753 /* guide_mountain_climber.m4a */ = {isa = PBXFileReference; path = guide_mountain_climber.m4a; sourceTree = "<group>"; };
+		959DB3483235163DD5B0059F /* ExerciseDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseDetailSheet.swift; sourceTree = "<group>"; };
+		A27D45CC0351C6A874224E83 /* count_14.m4a */ = {isa = PBXFileReference; path = count_14.m4a; sourceTree = "<group>"; };
+		A6050C93EA7A9F60B5447B2D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A83B2CD27757EEF54B1EEE63 /* count_7.m4a */ = {isa = PBXFileReference; path = count_7.m4a; sourceTree = "<group>"; };
+		A98FBA4F10079E48D8F1BC19 /* count_8.m4a */ = {isa = PBXFileReference; path = count_8.m4a; sourceTree = "<group>"; };
+		A9E6214C5E44919D81B90C08 /* start_push_up.m4a */ = {isa = PBXFileReference; path = start_push_up.m4a; sourceTree = "<group>"; };
+		BACA52CF06D8C13DE1FE3598 /* start_mountain_climber.m4a */ = {isa = PBXFileReference; path = start_mountain_climber.m4a; sourceTree = "<group>"; };
+		BB8E62CC10A10F172E706ED3 /* start_russian_twist.m4a */ = {isa = PBXFileReference; path = start_russian_twist.m4a; sourceTree = "<group>"; };
+		BC422F161FD1D795B0C046EF /* start_pike_push_up.m4a */ = {isa = PBXFileReference; path = start_pike_push_up.m4a; sourceTree = "<group>"; };
+		BC9CE5CF38AFDA968AEA7ED8 /* start_bicycle_crunch.m4a */ = {isa = PBXFileReference; path = start_bicycle_crunch.m4a; sourceTree = "<group>"; };
+		BE3A6020FD93AE4623E10920 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		C1130DE124AB6755339DFC77 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C153861205DE94DA013459FA /* start_leg_raise.m4a */ = {isa = PBXFileReference; path = start_leg_raise.m4a; sourceTree = "<group>"; };
+		C7470107F247529766D11C58 /* ActiveWorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveWorkoutView.swift; sourceTree = "<group>"; };
+		CA72741AAD0B455BD9DBB277 /* guide_ab_crunch.m4a */ = {isa = PBXFileReference; path = guide_ab_crunch.m4a; sourceTree = "<group>"; };
+		D2C0F797C11B0C39CE9B074D /* WakeOutApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeOutApp.swift; sourceTree = "<group>"; };
+		D3C00A147299CFB44A6E52E8 /* count_4.m4a */ = {isa = PBXFileReference; path = count_4.m4a; sourceTree = "<group>"; };
+		D4DB9519BB1A07CB373E4008 /* start_chair_dip.m4a */ = {isa = PBXFileReference; path = start_chair_dip.m4a; sourceTree = "<group>"; };
+		DDAC710C2975092DCC253325 /* guide_chair_dip.m4a */ = {isa = PBXFileReference; path = guide_chair_dip.m4a; sourceTree = "<group>"; };
+		E0A9770D0AD8AD7C56E534E5 /* guide_hammer_curl.m4a */ = {isa = PBXFileReference; path = guide_hammer_curl.m4a; sourceTree = "<group>"; };
+		E2690EF21231DDF2E4CA8E63 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		E77466966DE3CB4E553296EB /* coach_enabled.m4a */ = {isa = PBXFileReference; path = coach_enabled.m4a; sourceTree = "<group>"; };
+		E7C9C1535FF01CCD0A03E012 /* guide_pike_push_up.m4a */ = {isa = PBXFileReference; path = guide_pike_push_up.m4a; sourceTree = "<group>"; };
+		F0DF2E3873A195962E094DB5 /* ProgressViewTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressViewTab.swift; sourceTree = "<group>"; };
+		F3345B282AA3837966355555 /* guide_bicycle_crunch.m4a */ = {isa = PBXFileReference; path = guide_bicycle_crunch.m4a; sourceTree = "<group>"; };
+		F3F38031838162BA422FD533 /* WorkoutStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutStore.swift; sourceTree = "<group>"; };
+		F6739470CDD545B281209BF1 /* guide_plank_hold.m4a */ = {isa = PBXFileReference; path = guide_plank_hold.m4a; sourceTree = "<group>"; };
+		FF1BF9A73B015B893A87F063 /* count_5.m4a */ = {isa = PBXFileReference; path = count_5.m4a; sourceTree = "<group>"; };
+		FFDF6D0806D6991BDF339C61 /* count_6.m4a */ = {isa = PBXFileReference; path = count_6.m4a; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		71E1F3C6951F0F75524F0408 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				5C753FF493A958148CA93ABA /* KaiBase.usdz */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		820C6AF184EB4CA8391347A8 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				2C9282F0F062742D0016038E /* ExerciseAnimationView.swift */,
+				1375BD92E74AAA6DBB0EEAC1 /* MuscleBodyMapView.swift */,
+				BE3A6020FD93AE4623E10920 /* SharedComponents.swift */,
+				8F4C937488CCAFAB10674792 /* Trainer3DAnimator.swift */,
+				02A713960A3265EB2FDEE621 /* Trainer3DRig.swift */,
+				66FB5952C0FD7ECB7FAB9AA0 /* Trainer3DView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		8775A31884686E83859871D0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				749732D19CF15F5A8315CE13 /* Exercise.swift */,
+				2015362EAABF28202652B0EE /* WorkoutHistory.swift */,
+				3E3EAA2A46BC6E47AB741EA6 /* WorkoutProgram.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		90CF9AB6C7280F0EF9C1C21A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				71E1F3C6951F0F75524F0408 /* Models */,
+				A3A59AC670A9FE1D85FA994B /* Voice */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		919EE393629C85A5E75F139F /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				400E074EAF9ECF3AA0E462A1 /* WorkoutCatalog.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		A3A59AC670A9FE1D85FA994B /* Voice */ = {
+			isa = PBXGroup;
+			children = (
+				E77466966DE3CB4E553296EB /* coach_enabled.m4a */,
+				3D54E82E3AF362D38D531BD4 /* count_1.m4a */,
+				4725CF18B0AE80882A42B946 /* count_2.m4a */,
+				2371348D8F79AC95197BE679 /* count_3.m4a */,
+				D3C00A147299CFB44A6E52E8 /* count_4.m4a */,
+				FF1BF9A73B015B893A87F063 /* count_5.m4a */,
+				FFDF6D0806D6991BDF339C61 /* count_6.m4a */,
+				A83B2CD27757EEF54B1EEE63 /* count_7.m4a */,
+				A98FBA4F10079E48D8F1BC19 /* count_8.m4a */,
+				54660334885359FB7C6D9C32 /* count_9.m4a */,
+				41AC7B80F8F7A9B6F6756696 /* count_10.m4a */,
+				238EBB605894B3E37C87FF2D /* count_11.m4a */,
+				1E2C7E1F9BA13A111BB960A9 /* count_12.m4a */,
+				7A71CAE90C716919B1579539 /* count_13.m4a */,
+				A27D45CC0351C6A874224E83 /* count_14.m4a */,
+				58B0D3E38A944313C2BEE33D /* count_15.m4a */,
+				268EF22CE269410177DC3605 /* count_16.m4a */,
+				782B0D9942C9765DF81A8270 /* get_ready.m4a */,
+				CA72741AAD0B455BD9DBB277 /* guide_ab_crunch.m4a */,
+				7D0977B05BAE85D3C551BFD3 /* guide_bicep_curl.m4a */,
+				F3345B282AA3837966355555 /* guide_bicycle_crunch.m4a */,
+				DDAC710C2975092DCC253325 /* guide_chair_dip.m4a */,
+				885FD91001E89146731B3CDE /* guide_diamond_push_up.m4a */,
+				E0A9770D0AD8AD7C56E534E5 /* guide_hammer_curl.m4a */,
+				56B2F468043D023518516A45 /* guide_leg_raise.m4a */,
+				92409785B6E49DB862C1A753 /* guide_mountain_climber.m4a */,
+				E7C9C1535FF01CCD0A03E012 /* guide_pike_push_up.m4a */,
+				F6739470CDD545B281209BF1 /* guide_plank_hold.m4a */,
+				63E26C9CF5C06036E10703E5 /* guide_push_up.m4a */,
+				6392829C49FE1506DAD8976F /* guide_russian_twist.m4a */,
+				4D56D0092D304457D985C721 /* halfway.m4a */,
+				5DF896BF2484BF63E0FBFEAD /* rest_start.m4a */,
+				5F84549D0C6F264F44F9406B /* start_ab_crunch.m4a */,
+				1F362C23D3156D5F073C4B02 /* start_bicep_curl.m4a */,
+				BC9CE5CF38AFDA968AEA7ED8 /* start_bicycle_crunch.m4a */,
+				D4DB9519BB1A07CB373E4008 /* start_chair_dip.m4a */,
+				735B02EC5EB6C80250D05093 /* start_diamond_push_up.m4a */,
+				749A01106ABA656AD0705C2E /* start_hammer_curl.m4a */,
+				C153861205DE94DA013459FA /* start_leg_raise.m4a */,
+				BACA52CF06D8C13DE1FE3598 /* start_mountain_climber.m4a */,
+				BC422F161FD1D795B0C046EF /* start_pike_push_up.m4a */,
+				6E22F22399A027AB4583BA0D /* start_plank_hold.m4a */,
+				A9E6214C5E44919D81B90C08 /* start_push_up.m4a */,
+				BB8E62CC10A10F172E706ED3 /* start_russian_twist.m4a */,
+				7A61FBA5D3A859246DD17C25 /* workout_complete.m4a */,
+			);
+			path = Voice;
+			sourceTree = "<group>";
+		};
+		A9ED9F5E4695A62D9C4D9B5C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				37C880F6BA6C5CA0A5458588 /* ThaiVoiceCoach.swift */,
+				F3F38031838162BA422FD533 /* WorkoutStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B0B92AD31AFA7E1761A9B150 = {
+			isa = PBXGroup;
+			children = (
+				D74F210674D9354F39F0A353 /* WakeOut */,
+				EAFE6930146357743DEB822B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D74F210674D9354F39F0A353 /* WakeOut */ = {
+			isa = PBXGroup;
+			children = (
+				A6050C93EA7A9F60B5447B2D /* Assets.xcassets */,
+				C1130DE124AB6755339DFC77 /* Info.plist */,
+				D2C0F797C11B0C39CE9B074D /* WakeOutApp.swift */,
+				820C6AF184EB4CA8391347A8 /* Components */,
+				919EE393629C85A5E75F139F /* Data */,
+				8775A31884686E83859871D0 /* Models */,
+				90CF9AB6C7280F0EF9C1C21A /* Resources */,
+				A9ED9F5E4695A62D9C4D9B5C /* Services */,
+				FCEC2F98C15587D3F9B23303 /* Theme */,
+				E912F01E771D29B11179D378 /* Views */,
+			);
+			path = WakeOut;
+			sourceTree = "<group>";
+		};
+		E912F01E771D29B11179D378 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C7470107F247529766D11C58 /* ActiveWorkoutView.swift */,
+				5AD5B641232929990146671F /* ContentView.swift */,
+				959DB3483235163DD5B0059F /* ExerciseDetailSheet.swift */,
+				4E9D97671488BE119D0141F2 /* ExerciseLibraryView.swift */,
+				E2690EF21231DDF2E4CA8E63 /* HomeView.swift */,
+				3D9807C6C4634D0D2247EADB /* ProgramDetailSheet.swift */,
+				F0DF2E3873A195962E094DB5 /* ProgressViewTab.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		EAFE6930146357743DEB822B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				208C273AD421DB94C1DF3C30 /* WakeOut.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FCEC2F98C15587D3F9B23303 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				53903BFFFDD801D821E50933 /* AorTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2D6DF1E7579AA91DF55DF3A0 /* WakeOut */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA96E42E9D109FB2B0EFAB9B /* Build configuration list for PBXNativeTarget "WakeOut" */;
+			buildPhases = (
+				CCBDB5D39816F23B4808B6A6 /* Sources */,
+				FA3A13180AE5C4DF5A2F123E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WakeOut;
+			packageProductDependencies = (
+			);
+			productName = WakeOut;
+			productReference = 208C273AD421DB94C1DF3C30 /* WakeOut.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6F81BFA58C5486A02DBD6DE2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					2D6DF1E7579AA91DF55DF3A0 = {
+						DevelopmentTeam = V557P27AM6;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 6662DA29B728CA40EE7575BA /* Build configuration list for PBXProject "WakeOut" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B0B92AD31AFA7E1761A9B150;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EAFE6930146357743DEB822B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2D6DF1E7579AA91DF55DF3A0 /* WakeOut */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FA3A13180AE5C4DF5A2F123E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100B15BCD449AAB833BCE859 /* Assets.xcassets in Resources */,
+				275F66D1C3ECAB46AE9D9BD0 /* KaiBase.usdz in Resources */,
+				B9BB9FCD919AEB5C6CCB7665 /* coach_enabled.m4a in Resources */,
+				D7FA5E5B6C418C13F9F4E2F5 /* count_1.m4a in Resources */,
+				70B75EFB11B9F1EC17CAF178 /* count_10.m4a in Resources */,
+				822301252DDFB7F053CC0BC4 /* count_11.m4a in Resources */,
+				7C673597A527DE3059E9F1AB /* count_12.m4a in Resources */,
+				E6F1D3D66B538ABF7F944067 /* count_13.m4a in Resources */,
+				2926BF9652302BC01C69BCB2 /* count_14.m4a in Resources */,
+				2F17BA4D13F5342425602DE7 /* count_15.m4a in Resources */,
+				C38862C8D0105491D96B399F /* count_16.m4a in Resources */,
+				9D1781A184592E45814B59FA /* count_2.m4a in Resources */,
+				F672B913F6A8CDD7E5F84B79 /* count_3.m4a in Resources */,
+				8D5F0412C6073D6F1089876A /* count_4.m4a in Resources */,
+				135A61545066C46BDB4BBEFB /* count_5.m4a in Resources */,
+				C285D21203196EC51B48034B /* count_6.m4a in Resources */,
+				0D11CFD0F688C9C3B0D9F39C /* count_7.m4a in Resources */,
+				317698751A2EB2F0016A0732 /* count_8.m4a in Resources */,
+				9ADD521719DF75B9C20CE6DA /* count_9.m4a in Resources */,
+				D5910CDC64CC68E785648464 /* get_ready.m4a in Resources */,
+				909A404E331CC5A323D7C98E /* guide_ab_crunch.m4a in Resources */,
+				F41269DA5D8C30EE394E1F03 /* guide_bicep_curl.m4a in Resources */,
+				1ADA074D541EEFD0B5DD369D /* guide_bicycle_crunch.m4a in Resources */,
+				3A84721BE9EB91EA229FC65A /* guide_chair_dip.m4a in Resources */,
+				D79DFD2B834DBDB5270DB454 /* guide_diamond_push_up.m4a in Resources */,
+				B30C27225F2D15EB4D04B59D /* guide_hammer_curl.m4a in Resources */,
+				1BE5F1785446FC004D70A855 /* guide_leg_raise.m4a in Resources */,
+				D92D41E442C0EC46A6B30FA5 /* guide_mountain_climber.m4a in Resources */,
+				1F026E5975AF83CAC81161CF /* guide_pike_push_up.m4a in Resources */,
+				813C7F4FCDEA8B56C23EFA55 /* guide_plank_hold.m4a in Resources */,
+				4800284A0DA6DA1FC133BC9A /* guide_push_up.m4a in Resources */,
+				22D3355496DE0F1FDAAB91D7 /* guide_russian_twist.m4a in Resources */,
+				400FAF3A397A8652B14A06DF /* halfway.m4a in Resources */,
+				359A0CF0F447AC73BEE61BB7 /* rest_start.m4a in Resources */,
+				B3CAC53DDD7C78F26F9A5BE4 /* start_ab_crunch.m4a in Resources */,
+				20E3C25FE84ABBDF251FC106 /* start_bicep_curl.m4a in Resources */,
+				567582A12251279A7A432F30 /* start_bicycle_crunch.m4a in Resources */,
+				75F14730C80062F2A6E7022F /* start_chair_dip.m4a in Resources */,
+				FDBFE9658E20742E2CFC5628 /* start_diamond_push_up.m4a in Resources */,
+				4C09BE6E86F1988CAE313A89 /* start_hammer_curl.m4a in Resources */,
+				AF7AEB3EF7A45A1B75FEC66C /* start_leg_raise.m4a in Resources */,
+				38ADF1C0D754982651B682CB /* start_mountain_climber.m4a in Resources */,
+				9AABE22E90A66F424A4ECF39 /* start_pike_push_up.m4a in Resources */,
+				CEDA1F001EC6C516B341D98A /* start_plank_hold.m4a in Resources */,
+				B64B229B330D3FBBB843B5A9 /* start_push_up.m4a in Resources */,
+				B8F31522B34E8D6EBCF259B8 /* start_russian_twist.m4a in Resources */,
+				7101DCDED86873D5C9BC4831 /* workout_complete.m4a in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CCBDB5D39816F23B4808B6A6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A07068288872D1D774930782 /* ActiveWorkoutView.swift in Sources */,
+				182C2C9AACE8023FEDA6E7D9 /* AorTheme.swift in Sources */,
+				2EF74B7965785A78DF783CCD /* ContentView.swift in Sources */,
+				DA3AB95CD983B508A74713CF /* Exercise.swift in Sources */,
+				E54507AABC579CE532BAE6C9 /* ExerciseAnimationView.swift in Sources */,
+				E20DED9256F2778D53740882 /* ExerciseDetailSheet.swift in Sources */,
+				7167EF086B69A7AB2D4EBC95 /* ExerciseLibraryView.swift in Sources */,
+				B214C1E47E1F954BD1A701A7 /* HomeView.swift in Sources */,
+				C3C565955DECA9A9577DF42F /* MuscleBodyMapView.swift in Sources */,
+				4B6E61B5F05E80CE6D300707 /* ProgramDetailSheet.swift in Sources */,
+				D3295EB2548B429CB071E937 /* ProgressViewTab.swift in Sources */,
+				D1832B89C6EC4A34C4544524 /* SharedComponents.swift in Sources */,
+				F17D8B8E2D318BB446CA25E4 /* ThaiVoiceCoach.swift in Sources */,
+				FBD9B609ADEE1F8496D14D6E /* Trainer3DAnimator.swift in Sources */,
+				5D7FD31A607FD85A51EE161A /* Trainer3DRig.swift in Sources */,
+				BD40C48D78A8DF9BC54CD6FC /* Trainer3DView.swift in Sources */,
+				4ECF8DC58E52056D669E1349 /* WakeOutApp.swift in Sources */,
+				16A2200D34885928819B5DA2 /* WorkoutCatalog.swift in Sources */,
+				A9D3D662A8210499D60A429A /* WorkoutHistory.swift in Sources */,
+				B9793A9B1AA9EEA97DB0F73B /* WorkoutProgram.swift in Sources */,
+				AE7F38DD6C7FA473B38D37E9 /* WorkoutStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0B5153EEE6BB4B037977E5A5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WakeOut/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wakeout.app;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1496C92D1E393727E7C92D10 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WakeOut/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wakeout.app;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3E9D13D90DD77EAC90B6869D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = V557P27AM6;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		A875B09BF522C8CBD09F1F2F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = V557P27AM6;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6662DA29B728CA40EE7575BA /* Build configuration list for PBXProject "WakeOut" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E9D13D90DD77EAC90B6869D /* Debug */,
+				A875B09BF522C8CBD09F1F2F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CA96E42E9D109FB2B0EFAB9B /* Build configuration list for PBXNativeTarget "WakeOut" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0B5153EEE6BB4B037977E5A5 /* Debug */,
+				1496C92D1E393727E7C92D10 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6F81BFA58C5486A02DBD6DE2 /* Project object */;
+}

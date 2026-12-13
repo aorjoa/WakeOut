@@ -1,0 +1,10 @@
+.derivedData/
+DerivedData/
+build/
+.DS_Store
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+.env
+.env.*
